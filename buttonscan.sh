@@ -30,7 +30,7 @@ note() {
 }
 
 find_scanner() {
-    timeout 30 scanimage -f '%d%n' 2>/dev/null | head -n 1
+    timeout 30 scanimage -f '%d%n' 2>/dev/null | grep ^pixma | head -n 1
 }
 
 read_target() {
